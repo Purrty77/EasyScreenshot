@@ -1,0 +1,8 @@
+# Ignore build outputs, VS metadata, and generated test folders
+bin/
+obj/
+.vs/
+artifacts/
+test-build*/
+EasyScreenshot.Setup/payload/
+*.user

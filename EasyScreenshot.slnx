@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EasyScreenshot.Setup/EasyScreenshot.Setup.csproj" />
+  <Project Path="EasyScreenshot/EasyScreenshot.csproj" />
+</Solution>
